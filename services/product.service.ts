@@ -1,14 +1,13 @@
-// import products from '@/data/products.json'
-import { getProductsStore } from '@/lib/product.store'
+import products from '@/data/products.json'
 import { Product } from '@/types/product'
 import { CartItem } from '@/types/cart'
 
 export const getProducts = (): Product[] => {
-    return getProductsStore().filter(product => product.active)
+    return products.filter(product => product.active)
 }
 
 export const getProductsById = (id: string): Product | undefined => {
-    return getProductsStore().find(product => product.id === id)
+    return products.find(product => product.id === id)
 }
 
 export const validateStock = (items: CartItem[]) => {
