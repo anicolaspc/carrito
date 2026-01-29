@@ -1,0 +1,224 @@
+[
+  {
+    "id": "1",
+    "name": "Camiseta Básica Negra",
+    "price": 35000,
+    "description": "Camiseta de algodón 100%, cómoda y fresca.",
+    "stock": 50,
+    "image": "/images/camiseta-negra.jpg",
+    "category": "Ropa",
+    "rating": 4.5,
+    "active": true
+  },
+  {
+    "id": "2",
+    "name": "Camiseta Básica Blanca",
+    "price": 35000,
+    "description": "Camiseta blanca clásica para uso diario.",
+    "stock": 60,
+    "image": "/images/camiseta-blanca.jpg",
+    "category": "Ropa",
+    "rating": 4.6,
+    "active": true
+  },
+  {
+    "id": "3",
+    "name": "Jean Azul Hombre",
+    "price": 120000,
+    "description": "Jean slim fit, resistente y moderno.",
+    "stock": 25,
+    "image": "/images/jean-azul.jpg",
+    "category": "Ropa",
+    "rating": 4.4,
+    "active": true
+  },
+  {
+    "id": "4",
+    "name": "Tenis Deportivos Running",
+    "price": 220000,
+    "description": "Tenis ligeros ideales para correr.",
+    "stock": 18,
+    "image": "/images/tenis-running.jpg",
+    "category": "Calzado",
+    "rating": 4.8,
+    "active": true
+  },
+  {
+    "id": "5",
+    "name": "Zapatos Formales Hombre",
+    "price": 250000,
+    "description": "Zapatos elegantes para ocasiones formales.",
+    "stock": 12,
+    "image": "/images/zapatos-formales.jpg",
+    "category": "Calzado",
+    "rating": 4.3,
+    "active": true
+  },
+  {
+    "id": "6",
+    "name": "Chaqueta Impermeable",
+    "price": 180000,
+    "description": "Chaqueta resistente al agua y al viento.",
+    "stock": 20,
+    "image": "/images/impermeable.jpg",
+    "category": "Ropa",
+    "rating": 4.7,
+    "active": true
+  },
+  {
+    "id": "7",
+    "name": "Gorra Deportiva",
+    "price": 45000,
+    "description": "Gorra ajustable con diseño moderno.",
+    "stock": 40,
+    "image": "/images/gorra.jpg",
+    "category": "Accesorios",
+    "rating": 4.2,
+    "active": true
+  },
+  {
+    "id": "8",
+    "name": "Mochila Urbana",
+    "price": 160000,
+    "description": "Mochila espaciosa ideal para el día a día.",
+    "stock": 22,
+    "image": "/images/mochila.jpg",
+    "category": "Accesorios",
+    "rating": 4.6,
+    "active": true
+  },
+  {
+    "id": "9",
+    "name": "Reloj Digital Deportivo",
+    "price": 98000,
+    "description": "Reloj resistente al agua con cronómetro.",
+    "stock": 30,
+    "image": "/images/reloj-digital.jpg",
+    "category": "Accesorios",
+    "rating": 4.5,
+    "active": true
+  },
+  {
+    "id": "10",
+    "name": "Audífonos Inalámbricos",
+    "price": 150000,
+    "description": "Audífonos Bluetooth con estuche de carga.",
+    "stock": 35,
+    "image": "/images/audifonos.jpg",
+    "category": "Tecnología",
+    "rating": 4.7,
+    "active": true
+  },
+
+  {
+    "id": "11",
+    "name": "Mouse Inalámbrico",
+    "price": 60000,
+    "description": "Mouse ergonómico con conexión inalámbrica.",
+    "stock": 45,
+    "image": "/images/mouse.jpg",
+    "category": "Tecnología",
+    "rating": 4.4,
+    "active": true
+  },
+  {
+    "id": "12",
+    "name": "Teclado Mecánico",
+    "price": 210000,
+    "description": "Teclado mecánico RGB para gaming.",
+    "stock": 15,
+    "image": "/images/teclado.jpg",
+    "category": "Tecnología",
+    "rating": 4.8,
+    "active": true
+  },
+  {
+    "id": "13",
+    "name": "Monitor 24 Pulgadas",
+    "price": 650000,
+    "description": "Monitor Full HD ideal para trabajo y gaming.",
+    "stock": 10,
+    "image": "/images/monitor.jpg",
+    "category": "Tecnología",
+    "rating": 4.9,
+    "active": true
+  },
+  {
+    "id": "14",
+    "name": "Silla Gamer",
+    "price": 780000,
+    "description": "Silla ergonómica con soporte lumbar.",
+    "stock": 8,
+    "image": "/images/silla-gamer.jpg",
+    "category": "Hogar",
+    "rating": 4.6,
+    "active": true
+  },
+  {
+    "id": "15",
+    "name": "Escritorio de Oficina",
+    "price": 520000,
+    "description": "Escritorio amplio con estructura metálica.",
+    "stock": 6,
+    "image": "/images/escritorio.jpg",
+    "category": "Hogar",
+    "rating": 4.5,
+    "active": true
+  },
+
+  {
+    "id": "16",
+    "name": "Botella Térmica",
+    "price": 55000,
+    "description": "Botella térmica de acero inoxidable.",
+    "stock": 50,
+    "image": "/images/botella.jpg",
+    "category": "Accesorios",
+    "rating": 4.3,
+    "active": true
+  },
+  {
+    "id": "17",
+    "name": "Sudadera con Capucha",
+    "price": 140000,
+    "description": "Sudadera cómoda ideal para clima frío.",
+    "stock": 28,
+    "image": "/images/sudadera.jpg",
+    "category": "Ropa",
+    "rating": 4.6,
+    "active": true
+  },
+  {
+    "id": "18",
+    "name": "Pantalón Deportivo",
+    "price": 95000,
+    "description": "Pantalón flexible para entrenamiento.",
+    "stock": 32,
+    "image": "/images/pantalon-deportivo.jpg",
+    "category": "Ropa",
+    "rating": 4.4,
+    "active": true
+  },
+  {
+    "id": "19",
+    "name": "Sandalias Casual",
+    "price": 65000,
+    "description": "Sandalias cómodas para uso diario.",
+    "stock": 26,
+    "image": "/images/sandalias.jpg",
+    "category": "Calzado",
+    "rating": 4.1,
+    "active": true
+  },
+  {
+    "id": "20",
+    "name": "Perfume Masculino",
+    "price": 190000,
+    "description": "Fragancia fresca de larga duración.",
+    "stock": 14,
+    "image": "/images/perfume.jpg",
+    "category": "Accesorios",
+    "rating": 4.7,
+    "active": true
+  }
+]
