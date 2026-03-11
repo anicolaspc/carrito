@@ -6,9 +6,9 @@ interface Props {
     params: { id: string }
 }
 
-export default async function ProductPage({ params }: Props) {
+export default function ProductPage({ params }: Props) {
 
-    const product = getProductsById((await params).id)
+    const product = getProductsById(params.id)
 
     if (!product) {
         return <p className="p-6">Producto no encontrado</p>
@@ -28,8 +28,11 @@ export default async function ProductPage({ params }: Props) {
             <p className="mt-2">
                 {product.description}
             </p>
-            <p className="mt-4 font-bold">
-                {product.price}
+            <p className="mt-4 text-lg font-bold">
+                ${product.price.toLocaleString('es-ES', { minimumFractionDigits: 2 })}
+            </p>
+            <p className="mt-1 text-sm text-gray-600">
+                Stock: {product.stock} · Categoría: {product.category} · Rating: {product.rating}
             </p>
             <AddToCartButton product={product} />
         </main>

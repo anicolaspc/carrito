@@ -5,7 +5,7 @@ export interface Order {
     items: CartItem[];
     total: number;
     estado: 'pendiente' | 'pagado' | 'cancelado';
-    createdIn: string;
+    createdAt: string;
 
     client: {
         name: string;

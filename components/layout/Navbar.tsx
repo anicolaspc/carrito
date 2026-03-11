@@ -13,6 +13,9 @@ export function Navbar() {
                 <Link href='/shop'>
                     Productos
                 </Link>
+                <Link href='/orders'>
+                    Órdenes
+                </Link>
                 <Link href='/cart' className="relative">
                     🛒
                     {totalItems > 0 && (

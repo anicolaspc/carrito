@@ -1,5 +1,25 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
+# archivos sin utilizar
+/app/api/cart/route.ts
+/app/api/orders/route.ts
+/app/api/products/route.ts
+/components/cart/CartItem.tsx
+/components/cart/CartSummary.tsx
+/components/layout/Footer.tsx
+/components/product/ProductList.tsx
+/components/ui/Button.tsx
+/components/ui/Input.tsx
+/components/ui/Modal.tsx
+/context/CartContext.tsx
+/hooks/useCart.ts
+/hooks/useProducts.ts
+/lib/auth.ts
+/lib/db.ts
+/lib/utils.ts
+/services/cart.service.ts
+/styles/variables.css
+
 # dependencies
 /node_modules
 /.pnp
